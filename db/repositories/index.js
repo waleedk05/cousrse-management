@@ -1,0 +1,9 @@
+export { StudentsRepository } from "@/db/repositories/students-repository";
+export { AttendanceRepository } from "@/db/repositories/attendance-repository";
+export { ScheduleRepository } from "@/db/repositories/schedule-repository";
+export { SessionRepository } from "@/db/repositories/session-repository";
+export { CourseRepository } from "@/db/repositories/course-repository";
+export { SettingsRepository } from "@/db/repositories/settings-repository";
+export { AnnouncementRepository } from "@/db/repositories/announcement-repository";
+export { ActivityRepository } from "@/db/repositories/activity-repository";
+export { InstructorRepository } from "@/db/repositories/instructor-repository";

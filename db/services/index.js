@@ -1,0 +1,13 @@
+export { StudentsService } from "@/db/services/students-service";
+export { AttendanceService } from "@/db/services/attendance-service";
+export { CourseService } from "@/db/services/course-service";
+export { ScheduleService } from "@/db/services/schedule-service";
+export { SessionService } from "@/db/services/session-service";
+export { ReportService } from "@/db/services/report-service";
+export { SettingsService } from "@/db/services/settings-service";
+export { AnnouncementService } from "@/db/services/announcement-service";
+export { ActivityService } from "@/db/services/activity-service";
+export { InstructorService } from "@/db/services/instructor-service";
+export { DashboardService } from "@/db/services/dashboard-service";
+export { CoreManagementService } from "@/db/services/core-management-service";
+export { ImportExportService } from "@/db/services/import-export-service";
