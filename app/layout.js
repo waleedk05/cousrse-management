@@ -1,6 +1,7 @@
 import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { APP_META } from "@/lib/constants/app";
+import Providers from "@/app/providers";
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
@@ -26,7 +27,7 @@ export default function RootLayout({ children }) {
       className={`${spaceGrotesk.variable} ${jetBrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
-      {children}
+        <Providers>{children}</Providers>
       </body>
     </html>
   );
